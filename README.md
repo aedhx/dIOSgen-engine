@@ -1,5 +1,8 @@
 # dIOSgen engine
 
+> **Moved to [aedhx/dIOSgen/engine](https://github.com/aedhx/dIOSgen/tree/main/engine).** This repository is archived.
+> It keeps the source of the engine shipped with dIOSgen 0.9.0 to 0.9.2 (tags `v0.9.0` and `v0.9.2`).
+
 The engine that [dIOSgen](https://diosgen.adx.cool) bundles to read and write an iPhone's Home Screen. This repository
 is its corresponding source: dIOSgen ships it inside the app, and pymobiledevice3 is under the GPL-3.0.
 
